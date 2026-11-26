@@ -10,15 +10,13 @@ last line, per the kit format.
 from pathlib import Path
 
 LINE_1 = (
-    "A queue is a human caterpillar: each person is one segment, "
-    "and the whole creature only moves when the head at the front "
-    "inches forward."
+    "A queue is a human caterpillar: you are one segment in a long "
+    "body that only inches forward when the person at the front moves."
 )
 LINE_2 = (
-    "It works because it maps how everyone shuffles forward together "
-    "in single file and waits for the front, but it leaves out that "
-    "the people in a queue can talk, leave, or pick a different line, "
-    "which a caterpillar's segments cannot."
+    "It fits because it shows everyone moving together in one line, "
+    "but it leaves out that a person can step out and join a shorter "
+    "line, and a caterpillar's segments are stuck together."
 )
 
 ENTRY = LINE_1 + "\n" + LINE_2
